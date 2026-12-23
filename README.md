@@ -112,3 +112,13 @@ Git versions source code, reports, configuration and the checked-in synthetic ar
 - [x] **Explainability:** risk feature importance and threshold cost table are provided in `docs/modelling_report.md`.
 - [ ] **Production privacy/security:** authentication, authorization, secrets management, rate limiting and production data-retention controls are not implemented; this is a local coursework API only.
 - [ ] **External validity:** no real-world Swiggy validation or independent prospective evaluation exists; synthetic test performance must not be generalized to live customers.
+
+## Publish to the provided GitHub repository
+
+The local Git repository is on branch `main` and has the `origin` remote configured for `https://github.com/mamtasharan87-hub/Masai_SwiggyCare.git`. After extracting this project on a machine with GitHub authentication configured, publish the full 15-commit history with:
+
+```bash
+git push -u origin main
+```
+
+The remote repository was empty when inspected. This build session prepared the local Git history but did not push it; publishing requires an authenticated GitHub connection.
