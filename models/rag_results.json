@@ -1,0 +1,154 @@
+{
+  "min_score": 0.16,
+  "cosine_verification_pairs": 144,
+  "cosine_max_abs_difference": 3.552713678800501e-15,
+  "section_chunk_count": 12,
+  "fixed_200_char_chunk_count": 15,
+  "embedding_backend": "offline-hashing-fallback",
+  "embedding_dimension": 384,
+  "hit_at_1": 12,
+  "hit_at_1_pct": 100.0,
+  "hit_at_3": 12,
+  "hit_at_3_pct": 100.0,
+  "fixed_chunk_hit_at_1": 9,
+  "keyword_baseline_hits": 10,
+  "results": [
+    {
+      "question": "How much credit for an order delayed by 70 minutes?",
+      "expected": "P01",
+      "top1": "P01",
+      "top3": [
+        "P01",
+        "P08",
+        "P07"
+      ]
+    },
+    {
+      "question": "How long does a UPI refund take?",
+      "expected": "P02",
+      "top1": "P02",
+      "top3": [
+        "P02",
+        "P12",
+        "P03"
+      ]
+    },
+    {
+      "question": "What if an item is missing?",
+      "expected": "P03",
+      "top1": "P03",
+      "top3": [
+        "P03",
+        "P04",
+        "P05"
+      ]
+    },
+    {
+      "question": "How do I report cold food?",
+      "expected": "P04",
+      "top1": "P04",
+      "top3": [
+        "P04",
+        "P11",
+        "P08"
+      ]
+    },
+    {
+      "question": "Money debited but order not placed?",
+      "expected": "P05",
+      "top1": "P05",
+      "top3": [
+        "P05",
+        "P02",
+        "P08"
+      ]
+    },
+    {
+      "question": "Can I pay cash for a 2500 rupee order?",
+      "expected": "P06",
+      "top1": "P06",
+      "top3": [
+        "P06",
+        "P07",
+        "P05"
+      ]
+    },
+    {
+      "question": "What is the cancellation fee after restaurant accepts?",
+      "expected": "P07",
+      "top1": "P07",
+      "top3": [
+        "P07",
+        "P04",
+        "P01"
+      ]
+    },
+    {
+      "question": "Can I combine two promo codes?",
+      "expected": "P08",
+      "top1": "P08",
+      "top3": [
+        "P08",
+        "P07",
+        "P05"
+      ]
+    },
+    {
+      "question": "How can I change my registered mobile?",
+      "expected": "P09",
+      "top1": "P09",
+      "top3": [
+        "P09",
+        "P08",
+        "P07"
+      ]
+    },
+    {
+      "question": "What should I do if the app freezes?",
+      "expected": "P10",
+      "top1": "P10",
+      "top3": [
+        "P10",
+        "P05",
+        "P03"
+      ]
+    },
+    {
+      "question": "Do Gold members get free delivery?",
+      "expected": "P11",
+      "top1": "P11",
+      "top3": [
+        "P11",
+        "P04",
+        "P06"
+      ]
+    },
+    {
+      "question": "When is an unresolved ticket escalated?",
+      "expected": "P12",
+      "top1": "P12",
+      "top3": [
+        "P12",
+        "P10",
+        "P11"
+      ]
+    }
+  ],
+  "out_of_scope": [
+    {
+      "answer": "No policy found for this question.",
+      "sources": [],
+      "score": 0.08824775976597513
+    },
+    {
+      "answer": "No policy found for this question.",
+      "sources": [],
+      "score": 0.17424976788687097
+    },
+    {
+      "answer": "No policy found for this question.",
+      "sources": [],
+      "score": 0.044835883065424395
+    }
+  ]
+}
